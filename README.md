@@ -116,6 +116,27 @@ Debug builds keep the last 20 utterances as WAV files, handy for comparing engin
 adb exec-out run-as dev.remotedictation ls files/utterances
 ```
 
+## FAQ
+
+**How do I make the voice button on the Alexa remote work with LineageOS on a Fire TV Stick?**
+Install Remote Dictation and turn on its accessibility service. Holding the button then records
+from the remote's microphone and types what you said into the focused text field.
+
+**Is there voice typing or speech-to-text for Android TV without Google services?**
+Yes. Recognition runs on the stick with whisper.cpp (or Vosk). The app needs no Google services,
+no root and has no Internet permission.
+
+**Does it replace Alexa or Google Assistant?**
+No, it types text: search boxes, browsers, streaming apps. An optional assistant mode is on the
+[roadmap](#roadmap).
+
+**Which languages and devices does it support?**
+English for now (Italian is next). Tested on the Fire TV Stick 3rd gen / Lite (`sheldon`) with
+LineageOS 20; other `amazon-oss` builds with the same remote driver probably work.
+
+**Where do I download the APK?**
+There is no signed release yet: build it with the steps below.
+
 ## Roadmap
 
 - [x] **Whisper engine** (`stt-whisper`, whisper.cpp base.en), now the default.
